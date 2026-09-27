@@ -13,8 +13,9 @@
 ### ⚡ Quick Links
 - **Live Site**: [jashan2978.vercel.app](https://jashan2978.vercel.app)
 - **GitHub**: [@Jashan-randhawa](https://github.com/Jashan-randhawa)
-- **Framework**: Next.js 15/16 + React 19
+- **Framework**: Next.js 16 + React 19
 - **Styling**: Tailwind CSS v4
+- **Audio Engine**: JioSaavn DES-ECB Crypto
 
 ---
 - [GitHub Repository](https://github.com/Jashan-randhawa/Portfolio)

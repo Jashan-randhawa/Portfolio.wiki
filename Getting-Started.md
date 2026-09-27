@@ -1,6 +1,6 @@
 # 🚀 Getting Started
 
-This guide walks you through setting up and running the portfolio project locally on your machine.
+This guide walks you through setting up and running Jashanpreet Singh's developer portfolio locally on your machine.
 
 ---
 
@@ -8,7 +8,7 @@ This guide walks you through setting up and running the portfolio project locall
 
 Ensure you have the following installed:
 - **Node.js**: `>= 18.18.0` (Recommended: `v20.x` or `v22.x`)
-- **npm** or **yarn**: `npm >= 9.x` or `yarn >= 1.22.x`
+- **Package Manager**: **Yarn** (`yarn >= 1.22.x`, recommended) or **npm** (`npm >= 9.x`)
 - **Git**: For version control
 
 ---
@@ -24,50 +24,52 @@ cd Portfolio
 
 ## 📦 2. Install Dependencies
 
-Using npm:
-```bash
-npm install
-```
-
-Or using yarn:
+Using Yarn (recommended):
 ```bash
 yarn install
+```
+
+Or using npm:
+```bash
+npm install
 ```
 
 ---
 
 ## 🏃 3. Run Local Development Server
 
-Launch the Next.js development server with Turbopack:
+Launch the Next.js development server with Turbopack for high-speed HMR:
 
 ```bash
+yarn dev
+# or
 npm run dev
 ```
 
 Open your browser and navigate to:
 👉 **`http://localhost:3000`**
 
-The application will hot-reload automatically as you edit files in `src/`.
+The development server provides instantaneous Hot Module Replacement as you edit components in `src/` or data in `src/data/`.
 
 ---
 
 ## 🛠️ Available Scripts
 
-| Command | Description |
-|---|---|
-| `npm run dev` | Starts Next.js development server with Turbopack (`--turbopack`) |
-| `npm run build` | Compiles the production build with type checking and bundle analysis |
-| `npm run start` | Runs the compiled production server locally |
-| `npm run lint` | Runs ESLint 9 to detect code quality issues and syntax errors |
+| Script | Command (Yarn) | Command (npm) | Description |
+|---|---|---|---|
+| **Development** | `yarn dev` | `npm run dev` | Starts Next.js with Turbopack (`next dev --turbopack`) |
+| **Production Build** | `yarn build` | `npm run build` | Compiles optimized build via Webpack (`next build --webpack`) |
+| **Start Production** | `yarn start` | `npm run start` | Serves the compiled production build locally |
+| **Linting** | `yarn lint` | `npm run lint` | Runs ESLint 9 to verify code standards and type safety |
 
 ---
 
 ## 🏗️ 4. Build for Production
 
-Before deploying, verify that the project compiles cleanly without TypeScript or ESLint errors:
+Before pushing changes or deploying, verify that the project builds with zero warnings or errors:
 
 ```bash
-npm run build
+yarn build
 ```
 
-This generates the optimized `.next` distribution folder containing minified client bundles, optimized server components, and static pre-rendered routes.
+This generates the production `.next` distribution folder with pre-rendered static routes and optimized server components.
